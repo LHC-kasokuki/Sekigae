@@ -46,6 +46,16 @@
             <tr><td><span id="c6-0"></span>番</td><td><span id="c6-1"></span>番</td><td><span id="c6-2"></span>番</td><td><span id="c6-3"></span>番</td><td><span id="c6-4"></span>番</td></tr>
 
         </table>
+        <table align="center"border="5"width="1000" height="300">
+            <tr><td><span id="c16-4"></span>番</td><td><span id="c16-3"></span>番</td><td><span id="c16-2"></span>番</td><td><span id="c16-1"></span>番</td><td><span id="c16-0"></span>番</td></tr>
+            <tr><td><span id="c15-5"></span>番</td><td><span id="c15-4"></span>番</td><td><span id="c15-3"></span>番</td><td><span id="c15-2"></span>番</td><td><span id="c15-1"></span>番</td><td><span id="c15-0"></span>番</td></tr>
+            <tr><td><span id="c14-5"></span>番</td><td><span id="c14-4"></span>番</td><td><span id="c14-3"></span>番</td><td><span id="c14-2"></span>番</td><td><span id="c14-1"></span>番</td><td><span id="c14-0"></span>番</td></tr>
+            <tr><td><span id="c13-5"></span>番</td><td><span id="c13-4"></span>番</td><td><span id="c13-3"></span>番</td><td><span id="c13-2"></span>番</td><td><span id="c13-1"></span>番</td><td><span id="c13-0"></span>番</td></tr>
+            <tr><td><span id="c12-5"></span>番</td><td><span id="c12-4"></span>番</td><td><span id="c12-3"></span>番</td><td><span id="c12-2"></span>番</td><td><span id="c12-1"></span>番</td><td><span id="c12-0"></span>番</td></tr>
+            <tr><td><span id="c11-5"></span>番</td><td><span id="c11-4"></span>番</td><td><span id="c11-3"></span>番</td><td><span id="c11-2"></span>番</td><td><span id="c11-1"></span>番</td><td><span id="c11-0"></span>番</td></tr>
+            <tr><td><span id="c10-5"></span>番</td><td><span id="c10-3"></span>番</td><td><span id="c10-2"></span>番</td><td><span id="c10-1"></span>番</td><td><span id="c10-0"></span>番</td></tr>
+
+        </table>
     <br>
     <br>
     <br>
@@ -69,6 +79,7 @@
         <script>
             var irenai = [];
             var getElement = [[],[],[],[],[],[],[]];
+            var getElementcpy=[[],[],[],[],[],[],[]];
             var c = [[],[],[],[],[],[],[]];        //その席に座る出席番号
             var gyou = 7;
             //var finalgyou = 6;
@@ -143,11 +154,14 @@
                             else
                             {
                                 getElement[i][j] = document.getElementById(`c${i}-${j}`);
+                                getElementcpy[i][j]=document.getElementById(`c1${i}-${j}`);
                             }
                         }
                         else
                         {
                             getElement[i][j] = document.getElementById(`c${i}-${j}`);
+                            getElementcpy[i][j]=document.getElementById(`c1${i}-${j}`);
+                        }
                         }
                     }
                 }
@@ -297,6 +311,7 @@
                                         arcount=0;
                                         forFNumj++;
                                         getElement[i][l].textContent = c[i][l];
+                                        getElementcpy[i][l].textContent=c[i][l];
                                         await sleep((i+1)*100+forFNumj*10);
                                         Nankaime++;
                                     
@@ -325,6 +340,7 @@
                                     Num.splice(spliceNum,1);
                                     console.log(Num);
                                     getElement[i][j].textContent = c[i][j];
+                                    getElementcpy[i][j].textContent = c[i][j];
                                     //irenai.push(c00);
                                     distance += 15;
                                     Nankaime++;
@@ -344,6 +360,7 @@
                                 Num.splice(spliceNum,1);
                                 console.log(Num);
                                 getElement[i][k].textContent = c[i][k];
+                                getElementcpy[i][k].textContent = c[i][k];
                                 //irenai.push(c00);
                                 distance += 15;
                                 Nankaime++;
