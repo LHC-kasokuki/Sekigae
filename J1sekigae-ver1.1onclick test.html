@@ -299,7 +299,6 @@
                                         {
                                             for(let o = 0;o<cad;o++)
                                             {
-                                                //条件設定ミス
                                                 if(FrontCAd[o][0]<FrontCAd[cad][0])
                                                 {
                                                     arcount++;
@@ -312,7 +311,7 @@
                                         forFNumj++;
                                         getElement[i][l].textContent = c[i][l];
                                         getElementcpy[i][l].textContent=c[i][l];
-                                        await sleep((i+1)*100+forFNumj*10);
+                                        await sleep(100);
                                         Nankaime++;
                                     
                                     }
